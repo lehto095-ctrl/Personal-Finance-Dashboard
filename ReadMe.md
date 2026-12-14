@@ -8,15 +8,28 @@ Adam Lehto
 
 ## Project Overview
 
-The Personal Finance Dashboard is a responsive web application designed to help individuals track and manage their personal finances. Users can record income, expenses, and savings transactions while viewing real-time financial summaries and analytics.
+The Personal Finance Dashboard is a responsive web application designed to help individuals monitor and manage their personal finances. The application allows users to record income, expenses, and savings transactions while automatically calculating balances and displaying financial analytics.
 
-The application provides an easy-to-use interface for monitoring financial activity, setting savings goals, visualizing spending patterns, and exporting financial records.
+This project was developed using HTML, CSS, JavaScript, and Chart.js to provide an interactive and user-friendly financial tracking experience.
+
+---
+
+## Live Demo
+
+[View Live Website](https://lehto095-ctrl.github.io/Personal-Finance-Dashboard/)
+
+---
+
+## GitHub Repository
+
+[View Source Code](https://github.com/lehto095-ctrl/Personal-Finance-Dashboard)
 
 ---
 
 ## Features
 
 ### Transaction Management
+
 - Add income transactions
 - Add expense transactions
 - Add savings transactions
@@ -24,70 +37,73 @@ The application provides an easy-to-use interface for monitoring financial activ
 - View transaction history
 
 ### Financial Dashboard
-- Total Income Calculation
-- Total Expenses Calculation
-- Total Savings Calculation
+
+- Total Income Tracking
+- Total Expense Tracking
+- Total Savings Tracking
 - Available Balance Calculation
 
 ### Savings Goal Tracker
-- Set a savings goal
-- View goal progress
-- Interactive progress bar
 
-### Search and Filter
-- Search transactions by description
-- Filter transactions by type:
-  - Income
-  - Expense
-  - Savings
+- Create savings goals
+- Visual progress bar
+- Goal completion tracking
+
+### Search and Filter Tools
+
+- Search by description
+- Filter by income
+- Filter by expense
+- Filter by savings
 
 ### Financial Analytics
+
 - Total Transactions
 - Highest Income
 - Highest Expense
 - Average Expense
-- Savings Rate
-- Monthly Summary Statistics
+- Savings Rate Calculation
 
 ### Data Visualization
-- Doughnut chart using Chart.js
-- Visual breakdown of:
-  - Income
-  - Expenses
-  - Savings
 
-### User Experience
-- Responsive design
-- Mobile-friendly layout
-- Dark Mode toggle
-- Local Storage support
-- CSV Export functionality
+- Interactive Chart.js doughnut chart
+- Real-time financial breakdown
+
+### Additional Features
+
+- Dark Mode
+- Local Storage
+- CSV Export
+- Responsive Design
+- Mobile Friendly Interface
 
 ---
 
 ## Technologies Used
 
 ### HTML5
-Used to build the structure of the website, including:
 
+Used to create:
+
+- Page structure
 - Forms
 - Tables
-- Dashboard Cards
-- Statistics Sections
-- Savings Goal Components
+- Dashboard sections
+- Statistic cards
 
 ### CSS3
-Used to style the application, including:
 
-- Responsive Layout
-- Dark Mode
-- Dashboard Design
-- Progress Bar
-- Cards and Tables
-- Mobile Optimization
+Used for:
+
+- Responsive layouts
+- Dashboard design
+- Dark mode styling
+- Cards and tables
+- Mobile optimization
 
 ### JavaScript
-Used to create website functionality, including:
+
+Used for:
 
 - Transaction management
 - Financial calculations
@@ -95,17 +111,18 @@ Used to create website functionality, including:
 - Savings goal tracking
 - Chart generation
 - Local Storage
-- CSV export
+- CSV exporting
 
 ### Chart.js
-Used to generate interactive financial charts.
+
+Used to provide graphical financial analytics.
 
 ---
 
 ## Project Structure
 
 ```text
-personal-finance-dashboard/
+Personal-Finance-Dashboard/
 │
 ├── index.html
 ├── style.css
@@ -113,58 +130,39 @@ personal-finance-dashboard/
 ├── README.md
 │
 └── assets/
-    └── screenshots/
 ```
 
 ---
 
-## Installation Instructions
+## Installation
 
 1. Download all project files.
-2. Ensure the following files are in the same folder:
+2. Place all files in the same folder.
+3. Open `index.html` in a web browser.
 
-- index.html
-- style.css
-- script.js
-
-3. Open index.html in a web browser.
-
-No additional installation is required.
+No installation or database setup is required.
 
 ---
 
 ## How to Use
 
-### Add a Transaction
+### Adding Transactions
 
 1. Enter a description.
 2. Enter an amount.
 3. Select a date.
 4. Choose a transaction type.
-5. Click **Add Transaction**.
+5. Click Add Transaction.
 
-### Set a Savings Goal
+### Setting a Savings Goal
 
-1. Enter a goal amount.
-2. Click **Save Goal**.
-3. Track progress using the goal progress bar.
+1. Enter a savings goal amount.
+2. Click Save Goal.
+3. Monitor progress through the progress bar.
 
-### Search Transactions
+### Exporting Data
 
-Use the search box to quickly locate transactions by description.
-
-### Filter Transactions
-
-Use the filter menu to display:
-
-- All Transactions
-- Income
-- Expenses
-- Savings
-
-### Export Data
-
-Click **Export CSV** to download transaction data as a spreadsheet-compatible file.
+Click Export CSV to download transaction data as a spreadsheet-compatible file.
 
 ---
 
@@ -172,19 +170,19 @@ Click **Export CSV** to download transaction data as a spreadsheet-compatible fi
 
 ### Challenge
 
-Maintaining financial data after page refreshes.
+Maintaining financial data after browser refreshes.
 
 ### Solution
 
-Implemented Local Storage to permanently store user transactions in the browser.
+Implemented Local Storage to save all transaction data directly in the browser.
 
 ### Challenge
 
-Providing clear visual analytics.
+Creating dynamic visual reports.
 
 ### Solution
 
-Integrated Chart.js to generate a dynamic financial breakdown chart.
+Integrated Chart.js to generate real-time financial charts based on user data.
 
 ### Challenge
 
@@ -192,75 +190,53 @@ Creating a responsive user interface.
 
 ### Solution
 
-Used CSS Grid, Flexbox, and responsive media queries to support desktop, tablet, and mobile devices.
+Used Flexbox, CSS Grid, and media queries to support multiple screen sizes.
 
 ---
 
 ## Lessons Learned
 
-Through this project I improved my understanding of:
+Through this project, I improved my understanding of:
 
-- HTML structure
+- HTML document structure
 - CSS responsive design
-- DOM manipulation
+- JavaScript DOM manipulation
 - Event handling
 - Local Storage
-- Data visualization with Chart.js
-- JavaScript arrays and objects
-- Front-end project organization
+- Data visualization
+- Front-end application development
+- GitHub deployment
 
 ---
 
 ## Future Improvements
 
-Potential future enhancements include:
+Potential future improvements include:
 
-- Multiple user accounts
+- User account system
 - Cloud database integration
-- Budget category management
+- Budget categories
 - Monthly reports
 - Recurring transactions
-- Financial forecasting
-- Spending alerts and notifications
+- Advanced financial forecasting
 
 ---
 
 ## Screenshots
 
-Add screenshots of your completed application here.
+Add screenshots of:
 
-Examples:
-
-- Dashboard View
+- Main Dashboard
 - Dark Mode
-- Mobile View
+- Transaction History
 - Savings Goal Tracker
 - Financial Analytics Chart
-
----
-
-## Live Demo
-
-GitHub Pages Link:
-
-```text
-Add your GitHub Pages URL here
-```
-
----
-
-## Repository Link
-
-GitHub Repository:
-
-```text
-Add your GitHub Repository URL here
-```
+- Mobile View
 
 ---
 
 ## License
 
-Educational Use Only
+Educational Project
 
 Created by Adam Lehto

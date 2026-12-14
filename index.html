@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Finance Dashboard</title>
+    <title>Personal Finance Dashboard | Adam Lehto</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -15,16 +15,18 @@
 <body>
 
     <header class="header">
+
         <h1>Personal Finance Dashboard</h1>
 
         <button id="themeToggle">
             🌙 Dark Mode
         </button>
+
     </header>
 
     <main class="container">
 
-        <!-- Dashboard Summary Cards -->
+        <!-- Dashboard Cards -->
 
         <section class="dashboard">
 
@@ -50,7 +52,7 @@
 
         </section>
 
-        <!-- Transaction Form -->
+        <!-- Add Transaction -->
 
         <section class="section">
 
@@ -58,7 +60,7 @@
 
             <div class="form-grid">
 
-                <input type="text" id="description" placeholder="Transaction Description">
+                <input type="text" id="description" placeholder="Description">
 
                 <input type="number" id="amount" placeholder="Amount">
 
@@ -109,9 +111,9 @@
 
             <h2>Savings Goal Tracker</h2>
 
-            <div class="goal-controls">
+            <div class="goal-grid">
 
-                <input type="number" id="goalAmount" placeholder="Enter Your Savings Goal">
+                <input type="number" id="goalAmount" placeholder="Enter Savings Goal">
 
                 <button id="goalBtn">
                     Save Goal
@@ -137,29 +139,29 @@
 
             <h2>Financial Statistics</h2>
 
-            <div class="stats">
+            <div class="stats-grid">
 
-                <div class="stat-box">
+                <div class="stat-card">
                     <h4>Total Transactions</h4>
                     <p id="transactionCount">0</p>
                 </div>
 
-                <div class="stat-box">
+                <div class="stat-card">
                     <h4>Highest Expense</h4>
                     <p id="highestExpense">$0.00</p>
                 </div>
 
-                <div class="stat-box">
+                <div class="stat-card">
                     <h4>Highest Income</h4>
                     <p id="highestIncome">$0.00</p>
                 </div>
 
-                <div class="stat-box">
+                <div class="stat-card">
                     <h4>Average Expense</h4>
                     <p id="averageExpense">$0.00</p>
                 </div>
 
-                <div class="stat-box">
+                <div class="stat-card">
                     <h4>Savings Rate</h4>
                     <p id="savingsRate">0%</p>
                 </div>
@@ -176,75 +178,67 @@
 
             <div class="summary-grid">
 
-                <div class="summary-item">
-                    <span>Monthly Income</span>
-                    <strong id="monthlyIncome">$0.00</strong>
+                <div class="summary-card">
+                    <h4>Monthly Income</h4>
+                    <p id="monthlyIncome">$0.00</p>
                 </div>
 
-                <div class="summary-item">
-                    <span>Monthly Expenses</span>
-                    <strong id="monthlyExpenses">$0.00</strong>
+                <div class="summary-card">
+                    <h4>Monthly Expenses</h4>
+                    <p id="monthlyExpenses">$0.00</p>
                 </div>
 
-                <div class="summary-item">
-                    <span>Monthly Savings</span>
-                    <strong id="monthlySavings">$0.00</strong>
+                <div class="summary-card">
+                    <h4>Monthly Savings</h4>
+                    <p id="monthlySavings">$0.00</p>
                 </div>
 
-                <div class="summary-item">
-                    <span>Largest Expense</span>
-                    <strong id="largestExpense">$0.00</strong>
+                <div class="summary-card">
+                    <h4>Largest Expense</h4>
+                    <p id="largestExpense">$0.00</p>
                 </div>
 
             </div>
 
         </section>
 
-        <!-- Chart Area -->
+        <!-- Chart -->
 
         <section class="section">
 
             <h2>Financial Breakdown</h2>
 
-            <div class="chart-container">
-
+            <div style="width:100%; height:400px;">
                 <canvas id="financeChart"></canvas>
-
             </div>
 
         </section>
 
-        <!-- Transactions Table -->
+        <!-- Transaction History -->
 
         <section class="section">
 
             <h2>Transaction History</h2>
 
-            <div class="table-wrapper">
+            <table>
 
-                <table>
+                <thead>
 
-                    <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Type</th>
+                        <th>Amount</th>
+                        <th>Delete</th>
+                    </tr>
 
-                        <tr>
-                            <th>Date</th>
-                            <th>Description</th>
-                            <th>Type</th>
-                            <th>Amount</th>
-                            <th>Delete</th>
-                        </tr>
+                </thead>
 
-                    </thead>
+                <tbody id="transactionList">
 
-                    <tbody id="transactionList">
+                </tbody>
 
-                        <!-- JavaScript will populate rows -->
-
-                    </tbody>
-
-                </table>
-
-            </div>
+            </table>
 
         </section>
 
@@ -253,7 +247,7 @@
     <footer>
 
         <p>
-            Personal Finance Dashboard © 2026
+            Personal Finance Dashboard © 2026 | Adam Lehto
         </p>
 
     </footer>
